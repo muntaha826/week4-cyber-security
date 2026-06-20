@@ -67,3 +67,162 @@
 {"level":"info","message":"Server started"}
 {"level":"info","message":"Signup attempt: <script>alert('XSS')</script>"}
 {"level":"warn","message":"Invalid email: <script>alert('XSS')</script>"}
+{"level":"info","message":"Server started"}
+{"level":"info","message":"Signup attempt: test@gmail.com"}
+{"level":"info","message":"New user registered: test@gmail.com"}
+{"level":"warn","message":"Invalid token used"}
+{"level":"info","message":"Server started"}
+{"level":"info","message":"Signup attempt: test@gmail.com"}
+{"level":"info","message":"New user registered: test@gmail.com"}
+{"level":"info","message":"Login attempt: test@gmail.com"}
+{"level":"info","message":"Login successful: test@gmail.com"}
+{"level":"info","message":"Login attempt: test@gmail.com"}
+{"level":"warn","message":"Login failed (wrong password): test@gmail.com"}
+{"level":"info","message":"Login attempt: test@gmail.com"}
+{"level":"warn","message":"Login failed (wrong password): test@gmail.com"}
+{"level":"info","message":"Server started"}
+{"level":"info","message":"Signup attempt: test@gmail.com"}
+{"level":"info","message":"New user registered: test@gmail.com"}
+{"level":"info","message":"Login attempt: test@gmail.com"}
+{"level":"warn","message":"Login failed (wrong password): test@gmail.com"}
+{"level":"info","message":"Login attempt: test@gmail.com"}
+{"level":"info","message":"Login successful: test@gmail.com"}
+{"level":"info","message":"Server started"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (user not found): test@test.com"}
+{"level":"info","message":"Signup attempt: test@test.com"}
+{"level":"info","message":"New user registered: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Login failed (wrong password): test@test.com"}
+{"level":"info","message":"Server started"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #1 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #2 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #3 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #4 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #5 for: test@test.com"}
+{"level":"warn","message":"INTRUSION ALERT: test@test.com blocked for 15 minutes after 5 failed attempts"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Blocked login attempt for: test@test.com"}
+{"level":"info","message":"Server started"}
+{"level":"info","message":"Signup attempt: test@test.com"}
+{"level":"info","message":"New user registered: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #1 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #2 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #3 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #4 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #5 for: test@test.com"}
+{"level":"warn","message":"INTRUSION ALERT: test@test.com blocked for 15 minutes after 5 failed attempts"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Blocked login attempt for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Blocked login attempt for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Blocked login attempt for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Blocked login attempt for: test@test.com"}
+{"level":"info","message":"Server started"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #1 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #2 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #3 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #4 for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Failed login attempt #5 for: test@test.com"}
+{"level":"warn","message":"INTRUSION ALERT: test@test.com blocked for 15 minutes after 5 failed attempts"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Blocked login attempt for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Blocked login attempt for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Blocked login attempt for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Blocked login attempt for: test@test.com"}
+{"level":"info","message":"Login attempt: test@test.com"}
+{"level":"warn","message":"Blocked login attempt for: test@test.com"}
+{"level":"info","message":"Server started"}
+{"level":"warn","message":"Invalid API key attempt from IP: ::1"}
+{"level":"info","message":"Signup attempt: test@test.com"}
+{"level":"info","message":"New user registered: test@test.com"}
+{"level":"warn","message":"Invalid API key attempt from IP: ::1"}
+{"level":"warn","message":"Invalid API key attempt from IP: ::1"}
